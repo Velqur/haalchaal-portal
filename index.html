@@ -34,6 +34,8 @@
 
   <!-- Google Search Console Verification (Synced with velqur.in DNS TXT) -->
   <meta name="google-site-verification" content="ULGv8OxTZdZtPdwESNF0vQ2Y-RbnAGsfHjcGxy0bILs" />
+  <!-- Optional Bing HTML Meta Verification (Uncomment & paste content from Bing Webmaster Tools if not using BingSiteAuth.xml) -->
+  <!-- <meta name="msvalidate.01" content="PASTE_YOUR_BING_CODE_HERE" /> -->
 
   <!-- Canonical & Regional Language Signals -->
   <link rel="canonical" href="https://haalchaal.velqur.in/" />
@@ -675,8 +677,8 @@
       border-bottom: 1px solid var(--glass-border);
     }
 
-    /* Brand Image Hydration */
-    .brand-img-shell { position: relative; overflow: hidden; }
+    /* Brand Image Hydration (Strict Box Containment — Zero Overflow!) */
+    .brand-img-shell { position: relative; overflow: hidden; flex-shrink: 0; }
     .brand-img-fallback {
       position: absolute;
       inset: 0;
@@ -685,7 +687,14 @@
       justify-content: center;
       transition: opacity 0.24s ease;
     }
-    .brand-img-live { position: relative; z-index: 1; opacity: 0; transition: opacity 0.25s ease; }
+    .brand-img-live {
+      position: relative;
+      z-index: 1;
+      max-width: 100%;
+      max-height: 100%;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
     .brand-img-live.is-loaded { opacity: 1; }
     .brand-img-live.is-loaded + .brand-img-fallback { opacity: 0; pointer-events: none; }
 
@@ -1038,14 +1047,14 @@
 <body class="min-h-screen flex flex-col">
 
   <!-- =========================================================================
-       SIGNATURE HAAL CHAAL SPLASH SCREEN (Fast ~950ms, tap-to-skip)
+       SIGNATURE HAAL CHAAL SPLASH SCREEN (Fast ~900ms, tap-to-skip)
        ========================================================================= -->
   <div id="hcSplash" role="presentation" aria-hidden="true" data-nosnippet>
     <div class="splash-glow"></div>
     <div class="splash-ring-wrap">
       <div class="splash-ring-1"></div>
       <div class="splash-ring-2"></div>
-      <div class="splash-card brand-img-shell">
+      <div class="splash-card brand-img-shell" style="width:82px;height:82px;">
         <img
           src="icon.png"
           width="82"
@@ -1082,7 +1091,7 @@
       <a href="#home" data-scroll-target="home" class="flex items-center gap-3 shrink-0 group">
         <span
           class="brand-img-shell w-10 h-10 sm:w-11 sm:h-11 rounded-[14px] border flex items-center justify-center shadow-lg transition-transform duration-300 group-hover:scale-105"
-          style="background: var(--bg-surface); border-color: var(--glass-border);"
+          style="width:42px;height:42px;background: var(--bg-surface); border-color: var(--glass-border);"
         >
           <img
             src="icon.png"
@@ -1233,7 +1242,7 @@
                 <div class="p-header">
                   <div class="flex items-center justify-between">
                     <div class="flex items-center gap-2">
-                      <img src="icon.png" width="22" height="22" alt="" class="w-5.5 h-5.5 rounded-md object-cover" onerror="this.style.display='none'" />
+                      <img src="icon.png" width="22" height="22" alt="" class="w-5 h-5 rounded-md object-cover shrink-0" style="width:22px;height:22px;" onerror="this.style.display='none'" />
                       <span class="font-display font-extrabold text-[18px] tracking-tight text-[#00E676]">Haal Chaal</span>
                     </div>
                     <div class="flex items-center gap-3.5 text-[#8696A0] text-sm">
@@ -1580,7 +1589,7 @@
     <!-- =========================================================================
          4. CORE CAPABILITIES — 8 GLOSSY FEATURE CARDS
          ========================================================================= -->
-    <section id="features" class="py-16 sm:py-22 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
+    <section id="features" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
       <div class="max-w-7xl mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-12 reveal">
           <div class="section-tag mb-4"><i class="fas fa-layer-group"></i> Core Capabilities</div>
@@ -1664,7 +1673,7 @@
     <!-- =========================================================================
          5. SECURITY, PRIVACY & NETWORK RESILIENCE DEEP-DIVE (High-Authority SEO)
          ========================================================================= -->
-    <section id="security" class="py-16 sm:py-22 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
+    <section id="security" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
       <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-5 reveal">
@@ -1728,7 +1737,7 @@
     <!-- =========================================================================
          6. APP SPECIFICATIONS, COMPATIBILITY & NETWORK MATRIX (Search Gold!)
          ========================================================================= -->
-    <section id="specs" class="py-16 sm:py-22 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
+    <section id="specs" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
       <div class="max-w-7xl mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-12 reveal">
           <div class="section-tag mb-4"><i class="fas fa-microchip"></i> Technical Specifications</div>
@@ -1828,7 +1837,7 @@
     <!-- =========================================================================
          7. LIVE AUTO-SYNCED RELEASE NOTES & 30-SECOND INSTALL GUIDE
          ========================================================================= -->
-    <section id="changelog" class="py-16 sm:py-22 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
+    <section id="changelog" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 border-t" style="border-color: var(--glass-border);">
       <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
         <!-- Live Release Notes -->
         <div class="lg:col-span-7 glass-panel p-6 sm:p-9 reveal">
@@ -2132,17 +2141,17 @@
           </div>
         </div>
 
-        <!-- Clean Velqur Ecosystem Bridge -->
+        <!-- Clean Velqur Ecosystem Bridge (FIXED: Strict 56x56 container — no oversized logo!) -->
         <div class="glass-panel p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 reveal">
-          <div class="flex items-center gap-4">
+          <div class="flex items-center gap-4 min-w-0">
             <span
-              class="brand-img-shell w-13 h-13 rounded-2xl border flex items-center justify-center shrink-0"
-              style="background: var(--bg-surface); border-color: var(--glass-border);"
+              class="brand-img-shell w-14 h-14 rounded-2xl border flex items-center justify-center shrink-0"
+              style="width:56px;height:56px;background: var(--bg-surface); border-color: var(--glass-border);"
             >
               <img
                 src="logo.png"
-                width="52"
-                height="52"
+                width="56"
+                height="56"
                 alt="Velqur Studio Logo"
                 decoding="async"
                 class="brand-img-live w-full h-full object-contain p-1.5"
@@ -2151,7 +2160,7 @@
               />
               <span class="brand-img-fallback font-display font-extrabold text-base text-hc-neon">V</span>
             </span>
-            <div>
+            <div class="min-w-0">
               <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-hc-neon">Part of the Velqur Ecosystem</div>
               <h3 class="font-display font-bold text-lg sm:text-xl">Explore Velqur HQ &amp; 6 Free Client-Side Web Tools</h3>
               <p class="text-xs sm:text-sm mt-0.5" style="color: var(--text-secondary);">Indian UPI QR Studio, CSPRNG Dev Utils, 230+ SSH Commands, AI Prompts, Crypto &amp; SIP ROI, and 3D Cube Solver.</p>
@@ -2194,7 +2203,7 @@
         <div class="flex items-center gap-3.5 text-center md:text-left">
           <span
             class="brand-img-shell w-11 h-11 rounded-2xl border flex items-center justify-center shrink-0 shadow-lg"
-            style="background: var(--bg-surface); border-color: var(--glass-border);"
+            style="width:44px;height:44px;background: var(--bg-surface); border-color: var(--glass-border);"
           >
             <img
               src="icon.png"
@@ -2265,8 +2274,6 @@
         });
       });
 
-      // If visitor arrives via an old bookmarked `#download` or `#changelog` link,
-      // scroll cleanly to that section and immediately keep the URL bar clean!
       if (window.location.hash && window.location.hash.length > 1) {
         const initialTarget = window.location.hash.slice(1);
         window.setTimeout(() => smoothScrollToSection(initialTarget), 120);
