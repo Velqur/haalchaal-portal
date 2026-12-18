@@ -1,54 +1,72 @@
 <div align="center">
 
-# 🌿 Velqur — Official Web Ecosystem & Haal Chaal Portal
+<img src="icon.png" alt="Haal Chaal Official App Icon" width="84" height="84" />
 
-**Flagship landing page for [Haal Chaal](https://github.com/ankitucr/haalchaal-apk) + 6 zero-server, privacy-first web utilities — live at [velqur.in](https://velqur.in/).**
+# 💚 Haal Chaal — Official Web Portal
 
-[![Live Website](https://img.shields.io/badge/Live-velqur.in-00A859?style=for-the-badge&logo=googlechrome&logoColor=white)](https://velqur.in/)
-[![Haal Chaal Latest](https://img.shields.io/github/v/release/ankitucr/haalchaal-apk?label=Haal%20Chaal%20APK&color=00E676&style=for-the-badge)](https://github.com/ankitucr/haalchaal-apk/releases/latest)
-[![Tools Suite](https://img.shields.io/badge/Web%20Tools-6%20Free%20Utilities-06B6D4?style=for-the-badge)](https://velqur.in/tools)
-[![HTTPS](https://img.shields.io/badge/SSL-Enforced%20HTTPS-10B981?style=for-the-badge)](https://velqur.in/)
+**India's glossy, private Android messaging & thermal-cool HD WebRTC calling app by [Velqur](https://velqur.in/) — live at [haalchaal.velqur.in](https://haalchaal.velqur.in/).**
 
-**[🌐 Visit velqur.in](https://velqur.in/)** · **[🧰 Tools Hub](https://velqur.in/tools)** · **[📖 Manifesto & About](https://velqur.in/about.html)** · **[🛡️ Privacy Center](https://velqur.in/privacy.html)**
+[![Live Portal](https://img.shields.io/badge/Live-haalchaal.velqur.in-00A859?style=for-the-badge&logo=googlechrome&logoColor=white)](https://haalchaal.velqur.in/)
+[![Latest APK](https://img.shields.io/github/v/release/Velqur/haalchaal-apk?label=Haal%20Chaal%20APK&color=00E676&style=for-the-badge)](https://github.com/Velqur/haalchaal-apk/releases/latest)
+[![Android](https://img.shields.io/badge/Android-8.0%20to%2016%20(arm64)-06B6D4?style=for-the-badge&logo=android&logoColor=white)](https://haalchaal.velqur.in/#download)
+[![HTTPS](https://img.shields.io/badge/SSL-Enforced%20HTTPS-10B981?style=for-the-badge)](https://haalchaal.velqur.in/)
+
+**[📥 Download Latest APK](https://haalchaal.velqur.in/#download)** · **[🏢 Velqur HQ](https://velqur.in/)** · **[🧰 Free Web Tools](https://tools.velqur.in/)** · **[🛡️ Privacy Policy](https://velqur.in/privacy.html)**
 
 </div>
 
 ---
 
-## ✨ What Powers `velqur.in`
+## ✨ What Powers `haalchaal.velqur.in`
 
-### 📱 Flagship Portal (`index.html`)
-- **Zero-Maintenance GitHub Release Auto-Sync:** Automatically fetches the latest release tag, direct `.apk` binary URL, file size, download count, and parsed *"What's New"* highlights straight from [`ankitucr/haalchaal-apk`](https://github.com/ankitucr/haalchaal-apk/releases/latest) with smart `localStorage` caching.
-- **Interactive 3D Phone Preview:** Live chat simulator with interactive poll voting, status story viewer, and HD Video Call Portrait Face Glow filter preview.
-- **Synced Dual Theme Engine (`hc_theme`):** Shared Light (*HaalChaal Mode*) and Deep Obsidian Dark theme persisted across every page of the site.
-- **Interactive Tool Showcase:** Live mini-widgets embedded directly on the homepage so visitors can interact with every Velqur utility before launching.
-
----
-
-### 🧰 Browser-Native Web Tools Suite (`100% Client-Side`)
-
-| Tool | Live URL | Highlights |
-| :--- | :--- | :--- |
-| **🧊 3D Rubik's Cube Solver** | [`/speedcube`](https://velqur.in/speedcube) | Live **Camera 3×3 Color Scanner**, spin-locked drift-free painting, 6 Face-Snap views, interactive 2D Net map, Web Worker Kociemba solver (~20 moves), and CFOP library. |
-| **📈 Crypto Futures & Indian SIP ROI** | [`/crypto-calculator`](https://velqur.in/crypto-calculator) | Real-time **Binance 24h feed**, isolated 1–125x leverage PnL, liquidation & Risk:Reward planner, plus Indian Step-Up SIP & Lumpsum donut charts. |
-| **🤖 AI Prompt Dispenser** | [`/ai-prompts`](https://velqur.in/ai-prompts) | 5 specialized engines (**DaVinci/MJ**, **Fliki**, **Canva Pro**, **ChatGPT/Claude**, **Code Architect**), negative prompts, token counter, and `localStorage` saved favorites. |
-| **💻 230+ Terminal & SSH Guide** | [`/ssh-tools`](https://velqur.in/ssh-tools) | 24 categories across Linux, SSH, Docker, Kubernetes, Git, MySQL, PostgreSQL, MongoDB & Redis with `/` search, difficulty chips, and bookmark stars. |
-| **📲 UPI & Branded QR Studio** | [`/qr-studio`](https://velqur.in/qr-studio) | Official NPCI `upi://pay` QR codes (GPay/PhonePe/Paytm/BHIM), Wi-Fi auto-join, WhatsApp links, custom colors/shapes, HD PNG, Vector SVG & Printable Shop Standee Cards. |
-| **🔐 Dev & Security Studio** | [`/dev-utils`](https://velqur.in/dev-utils) | Web Crypto CSPRNG Password & Passphrase Vault, JSON Beautifier/Validator, Offline JWT Decoder, UTF-8 Base64/URL/SHA-256/SHA-512 Codec, and Word Counter. |
+- **Zero-Maintenance GitHub Release Auto-Sync:** Automatically fetches the latest release tag, signed `arm64-v8a` `.apk` download link, file size, download count, and parsed *"What's New"* highlights straight from [`Velqur/haalchaal-apk`](https://github.com/Velqur/haalchaal-apk/releases/latest) with smart `localStorage` caching.
+- **Interactive 3D Phone Preview:** Live glossy Haal Chaal simulator featuring real-time chat playback, interactive poll voting, 24-hour status story viewer, and HD Video Call **Portrait Face Glow** filter preview.
+- **Synced Dual Theme Engine (`hc_theme`):** Signature Haal Chaal Obsidian Dark & Emerald Light themes synced seamlessly across `velqur.in`, `haalchaal.velqur.in`, and `tools.velqur.in`.
+- **Fast Branded Email Asset CDN:** Hosts the lightweight Retina `email-icon.png` (`128×128 px`) used in verified Haal Chaal OTP & security emails sent from `security@velqur.in`.
+- **App-Focused SEO & Rich Schema:** Clean hashless smooth navigation, multi-size `icon.png` favicons, Open Graph & Twitter cards, and JSON-LD (`MobileApplication`, `HowTo`, `FAQPage`, `BreadcrumbList`).
 
 ---
 
-## 🛠️ Tech Stack & SEO Architecture
-- **Frontend:** Semantic HTML5, Tailwind CSS, Custom Glassmorphic CSS Variables, Vanilla ES6+ JavaScript.
-- **3D & Crypto APIs:** Three.js (WebGL), Web Workers, `getUserMedia` Camera API, Web Crypto API (`CSPRNG` + `SubtleCrypto`), Canvas 2D & Vector SVG export.
-- **Technical SEO:** Canonical URLs, Velqur V-Prism SVG Favicon, Open Graph & Twitter Cards, Structured Data JSON-LD (`WebSite`, `Organization`, `SoftwareApplication`, `WebApplication`, `FAQPage`, `BreadcrumbList`), `robots.txt`, and 10-URL `sitemap.xml`.
+## 🌐 Velqur Official Ecosystem
+
+| Property | Live URL | Repository | Purpose |
+| :--- | :--- | :--- | :--- |
+| **🏢 Velqur Studio HQ** | [`velqur.in`](https://velqur.in/) | [`Velqur/haalchaal-web`](https://github.com/Velqur/haalchaal-web) | Company headquarters, manifesto, legal & trust center |
+| **💬 Haal Chaal Portal** | [`haalchaal.velqur.in`](https://haalchaal.velqur.in/) | [`Velqur/haalchaal-portal`](https://github.com/Velqur/haalchaal-portal) | Official Haal Chaal landing page, specs & APK download hub |
+| **📦 Haal Chaal Releases** | [`GitHub Releases`](https://github.com/Velqur/haalchaal-apk/releases/latest) | [`Velqur/haalchaal-apk`](https://github.com/Velqur/haalchaal-apk) | Verified signed Android `arm64-v8a` APK releases |
+| **🧰 Velqur Tools Hub** | [`tools.velqur.in`](https://tools.velqur.in/) | [`Velqur/velqur-tools`](https://github.com/Velqur/velqur-tools) | 6 free, 100% client-side browser utilities |
+
+---
+
+## 📂 Repository Structure
+
+```text
+haalchaal-portal/
+├── index.html          # Official Haal Chaal landing portal (auto-synced with Velqur/haalchaal-apk)
+├── icon.png            # High-resolution Haal Chaal app icon & favicon
+├── email-icon.png      # Lightweight 128×128 Retina icon for fast OTP email loading
+├── logo.png            # Velqur studio emblem (ecosystem bridge)
+├── robots.txt          # Search crawler rules
+├── sitemap.xml         # Canonical portal sitemap
+├── BingSiteAuth.xml    # Bing Webmaster verification
+└── CNAME               # Custom domain binding (haalchaal.velqur.in)
+```
 
 ---
 
 ## 🚀 Local Preview
 
 ```bash
-git clone https://github.com/ankitucr/haalchaal-web.git
-cd haalchaal-web
+git clone https://github.com/Velqur/haalchaal-portal.git
+cd haalchaal-portal
 python3 -m http.server 8000
 # Open http://localhost:8000
+```
+
+---
+
+<div align="center">
+
+Built with 💚 in India by **[Velqur](https://velqur.in/)** · Founded by **Ankit Shrivastav** · Support: [customerservice@velqur.in](mailto:customerservice@velqur.in)
+
+</div>
