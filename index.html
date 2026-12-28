@@ -16,7 +16,7 @@
   />
   <meta
     name="keywords"
-    content="Haal Chaal, Haal Chaal APK download, Haal Chaal app, HaalChaal, Halchal, Haal-Chaal, haalchaal.velqur.in, Velqur, Velquer, Velkur, Indian messaging app, private chat app Android India, encrypted HD video calling app, System PiP video call Android, offline messaging app India, WebRTC calling app, Ankit Shrivastav"
+    content="Haal Chaal, Haal Chaal APK download, Haal Chaal app, HaalChaal, Halchal, Haal-Chaal, haalchaal.velqur.in, Haal Chaal PhonePe Appstore, Haal Chaal Uptodown, Velqur, Velquer, Velkur, Indian messaging app, private chat app Android India, encrypted HD video calling app, System PiP video call Android, offline messaging app India, WebRTC calling app, Ankit Shrivastav"
   />
   <meta name="author" content="Ankit Shrivastav, Velqur" />
   <meta name="publisher" content="Velqur" />
@@ -62,7 +62,7 @@
   <meta property="og:title" content="Haal Chaal — India's Glossy, Private Messaging &amp; HD Video Calling App" />
   <meta
     property="og:description"
-    content="Ab Glossy andaaz me pucho, Kya Haal Chaal? Download the official signed Android APK free — offline-first chats, zero-freeze HD calls, Studio Beauty, System PiP &amp; zero ad trackers."
+    content="Ab Glossy andaaz me pucho, Kya Haal Chaal? Download free via Direct Signed APK, PhonePe Appstore, or Uptodown — offline-first chats, zero-freeze HD calls, Studio Beauty, System PiP &amp; zero ad trackers."
   />
   <meta property="og:image" content="https://haalchaal.velqur.in/icon.png?v=2" />
   <meta property="og:image:alt" content="Haal Chaal Official Android App Icon" />
@@ -145,9 +145,10 @@
         "inLanguage": ["en", "hi"],
         "url": "https://haalchaal.velqur.in/",
         "downloadUrl": "https://github.com/Velqur/haalchaal-apk/releases/latest",
-        "installUrl": "https://haal-chaal.en.uptodown.com/android",
+        "installUrl": "https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/",
         "releaseNotes": "https://github.com/Velqur/haalchaal-apk/releases/latest",
         "sameAs": [
+          "https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/",
           "https://haal-chaal.en.uptodown.com/android",
           "https://github.com/Velqur/haalchaal-apk"
         ],
@@ -176,7 +177,7 @@
             "@type": "HowToStep",
             "position": 1,
             "name": "Download the Official Signed APK",
-            "text": "Tap the Download Official APK button on haalchaal.velqur.in or install via our verified Uptodown Store listing to get the latest signed arm64-v8a release."
+            "text": "Tap Download Official APK on haalchaal.velqur.in, or install via our verified PhonePe Appstore or Uptodown Store listing to get the latest signed arm64-v8a release."
           },
           {
             "@type": "HowToStep",
@@ -209,7 +210,7 @@
             "name": "Where can I safely download the official Haal Chaal APK?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Always download Haal Chaal exclusively from https://haalchaal.velqur.in/, our official Uptodown Store listing at https://haal-chaal.en.uptodown.com/android, or Velqur's official GitHub repository at https://github.com/Velqur/haalchaal-apk/releases to ensure you receive a verified, unmodified, signed arm64-v8a APK."
+              "text": "Always download Haal Chaal exclusively from https://haalchaal.velqur.in/, our verified PhonePe Appstore listing (https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/), our official Uptodown Store listing (https://haal-chaal.en.uptodown.com/android), or Velqur's official GitHub repository at https://github.com/Velqur/haalchaal-apk/releases to ensure you receive a verified, unmodified, signed arm64-v8a APK."
             }
           },
           {
@@ -273,8 +274,10 @@
         var saved = localStorage.getItem('hc_theme');
         var theme = saved === 'light' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.classList.toggle('dark', theme === 'dark');
       } catch (_) {
         document.documentElement.setAttribute('data-theme', 'dark');
+        document.documentElement.classList.add('dark');
       }
       if (/bot|crawler|spider|lighthouse|pagespeed|google|bing|yandex|duckduck/i.test(navigator.userAgent || '') || navigator.webdriver) {
         document.documentElement.classList.add('is-crawler');
@@ -658,6 +661,14 @@
       color: var(--hc-green);
     }
 
+    /* Official Verified Store Accents */
+    .btn-phonepe { border-color: rgba(167, 139, 250, 0.48) !important; }
+    .btn-phonepe:hover { border-color: #A78BFA !important; color: #C4B5FD !important; }
+    [data-theme="light"] .btn-phonepe:hover { color: #6D28D9 !important; }
+    .btn-uptodown { border-color: rgba(0, 170, 213, 0.45) !important; }
+    .btn-uptodown:hover { border-color: #00AAD5 !important; color: #38BDF8 !important; }
+    [data-theme="light"] .btn-uptodown:hover { color: #0369A1 !important; }
+
     .glass-header {
       background: var(--bg-nav);
       backdrop-filter: blur(22px) saturate(175%);
@@ -684,6 +695,35 @@
     }
     .brand-img-live.is-loaded { opacity: 1; }
     .brand-img-live.is-loaded + .brand-img-fallback { opacity: 0; pointer-events: none; }
+
+    /* Inline 3-Stage Animated Velqur Adaptive V Logo */
+    .vq-mark .vq-l { fill: #0F172A; }
+    .vq-mark .vq-r { fill: #334155; }
+    .vq-mark .vq-sl { stroke: #090D16; }
+    .vq-mark .vq-sr { stroke: #475569; }
+    .vq-mark .vq-c { fill: #FFFFFF; }
+    .vq-mark .vq-sh { fill: #FFFFFF; fill-opacity: 0.30; }
+    [data-theme="dark"] .vq-mark .vq-l, .dark .vq-mark .vq-l { fill: #F8FAFC; }
+    [data-theme="dark"] .vq-mark .vq-r, .dark .vq-mark .vq-r { fill: #94A3B8; }
+    [data-theme="dark"] .vq-mark .vq-sl, .dark .vq-mark .vq-sl { stroke: #FFFFFF; }
+    [data-theme="dark"] .vq-mark .vq-sr, .dark .vq-mark .vq-sr { stroke: #94A3B8; }
+    [data-theme="dark"] .vq-mark .vq-c, .dark .vq-mark .vq-c { fill: #0B1120; }
+    [data-theme="dark"] .vq-mark .vq-sh, .dark .vq-mark .vq-sh { fill: #FFFFFF; fill-opacity: 0.56; }
+    .vq-stroke { stroke-dasharray: 100; stroke-dashoffset: 100; animation: vqDraw 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards, vqStrokeFade 0.45s ease-out 0.8s forwards; }
+    .vq-fill { opacity: 0; animation: vqFadeIn 0.55s ease-out 0.35s forwards; }
+    .vq-shine-bar { opacity: 0; animation: vqSweep 3.8s cubic-bezier(0.4, 0, 0.2, 1) 1.1s infinite; }
+    .vq-core { opacity: 0; transform-origin: 64px 86.5px; animation: vqPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.72s forwards, vqPulse 3.6s ease-in-out 1.35s infinite; }
+    @keyframes vqDraw { to { stroke-dashoffset: 0; } }
+    @keyframes vqStrokeFade { to { stroke-opacity: 0; } }
+    @keyframes vqFadeIn { to { opacity: 1; } }
+    @keyframes vqSweep {
+      0%, 62% { transform: translateX(-56px) skewX(-22deg); opacity: 0; }
+      68%     { opacity: 1; }
+      94%     { transform: translateX(176px) skewX(-22deg); opacity: 1; }
+      100%    { transform: translateX(176px) skewX(-22deg); opacity: 0; }
+    }
+    @keyframes vqPop { 0% { opacity: 0; transform: scale(0.25); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes vqPulse { 0%, 100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.18); opacity: 1; } }
 
     /* Signature Theme Pill Switch */
     .theme-switch {
@@ -744,11 +784,44 @@
       pointer-events: auto;
     }
 
+    /* Zero-CLS Reservations for Async GitHub Release Hydration */
+    #heroVersionBadge { display: inline-block; min-width: 196px; text-align: center; }
+    #changelogList { min-height: 268px; }
+
+    /* Zero-alert Toast & Sticky Mobile Bar */
+    #hcToast {
+      position: fixed;
+      bottom: 86px;
+      left: 50%;
+      transform: translate(-50%, 16px);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 95;
+      transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #hcToast.show { opacity: 1; transform: translate(-50%, 0); }
+    @media (min-width: 1024px) { #hcToast { bottom: 26px; } }
+
+    .hc-mobile-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: max(12px, env(safe-area-inset-bottom));
+      z-index: 55;
+      background: var(--bg-nav);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      border: 1px solid var(--glass-border-hover);
+      border-radius: 18px;
+      box-shadow: 0 20px 44px -10px rgba(0, 0, 0, 0.85), var(--shadow-neon);
+    }
+    @media (max-width: 1023px) { body { padding-bottom: 84px; } }
+
     .reveal {
       opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
-                  transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transform: translateY(14px);
+      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
@@ -757,7 +830,7 @@
     .faq-chevron { transition: transform 0.24s ease; }
 
     /* =========================================================================
-       5. SIGNATURE 3D INTERACTIVE PHONE MOCKUP (Left Hero Pedestal)
+       5. SIGNATURE 3D INTERACTIVE PHONE MOCKUP (With Live PiP & Upload Ring)
        ========================================================================= */
     .phone-scene {
       perspective: 2000px;
@@ -1015,6 +1088,45 @@
     .vc-filter-warm { filter: brightness(1.08) sepia(0.16) saturate(1.14); }
     .vc-ring-light { box-shadow: inset 0 0 0 7px rgba(255, 248, 232, 0.88), inset 0 0 38px rgba(255, 244, 214, 0.45); }
 
+    /* Interactive Call Buttons & Floating PiP Mini Window */
+    .p-ctrl-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: all 0.18s ease;
+    }
+    .p-ctrl-btn:hover { background: rgba(255, 255, 255, 0.24); }
+    .p-ctrl-btn.is-active { background: #FFFFFF; color: #070E13; }
+    .p-ctrl-btn.is-muted { background: rgba(244, 63, 94, 0.28); border-color: rgba(244, 63, 94, 0.65); color: #FDA4AF; }
+
+    .p-pip-mini {
+      position: absolute;
+      top: 98px;
+      right: 12px;
+      width: 112px;
+      border-radius: 18px;
+      padding: 10px 8px;
+      z-index: 90;
+      background: radial-gradient(circle at 50% 25%, #0F4036, #070E13 80%);
+      border: 1.5px solid rgba(0, 230, 118, 0.52);
+      box-shadow: 0 18px 34px rgba(0, 0, 0, 0.72), 0 0 18px rgba(0, 230, 118, 0.25);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .p-pip-mini.active { display: flex; animation: msgPop 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .p-pip-mini:hover { transform: scale(1.04); }
+
     .wave-bar {
       width: 3px;
       height: 24px;
@@ -1031,11 +1143,18 @@
 
     @media (prefers-reduced-motion: reduce) {
       #hcSplash { display: none !important; }
-      .ambient-orb, .splash-ring-1, .splash-ring-2, .wave-bar { animation: none !important; }
+      .ambient-orb, .splash-ring-1, .splash-ring-2, .wave-bar,
+      .vq-stroke, .vq-fill, .vq-core, .vq-shine-bar { animation: none !important; }
+      .vq-stroke { stroke-dashoffset: 0 !important; stroke-opacity: 0 !important; }
+      .vq-fill, .vq-core { opacity: 1 !important; }
+      .vq-shine-bar { opacity: 0 !important; }
       .reveal { opacity: 1; transform: none; }
     }
     .is-crawler #hcSplash { display: none !important; }
     .is-crawler .reveal { opacity: 1 !important; transform: none !important; }
+    .is-crawler .vq-stroke { animation: none !important; stroke-dashoffset: 0 !important; stroke-opacity: 0 !important; }
+    .is-crawler .vq-fill, .is-crawler .vq-core { animation: none !important; opacity: 1 !important; }
+    .is-crawler .vq-shine-bar { animation: none !important; opacity: 0 !important; }
   </style>
 
   <noscript><style>#hcSplash { display: none !important; } .reveal { opacity: 1; transform: none; }</style></noscript>
@@ -1069,8 +1188,9 @@
     <div class="font-mono text-[10px] font-bold tracking-[0.28em] uppercase mt-1" style="color: var(--hc-neon); opacity: 0.85;">BY VELQUR · INDIA</div>
   </div>
 
-  <!-- Reading Progress Bar & Animated Emerald Backdrop -->
+  <!-- Reading Progress Bar, Toast & Animated Emerald Backdrop -->
   <div id="scrollProgress" aria-hidden="true"></div>
+  <div id="hcToast" role="status" aria-live="polite" class="px-4 py-2.5 rounded-xl border font-mono text-xs font-bold shadow-2xl" style="background: var(--bg-surface); border-color: var(--glass-border-hover); color: var(--text-primary);"></div>
   <canvas id="particleCanvas" aria-hidden="true"></canvas>
   <div class="hc-grid" aria-hidden="true"></div>
   <div class="ambient-orb orb-1" aria-hidden="true"></div>
@@ -1184,8 +1304,7 @@
 
   <main class="flex-1 w-full">
     <!-- =========================================================================
-         2. FLAGSHIP HERO — LEFT: 3D INTERACTIVE PHONE | RIGHT: SLOGAN + DOWNLOAD BAR
-         (Mobile stacks Slogan + Download Bar first for instant conversion, Desktop puts Phone Left!)
+         2. FLAGSHIP HERO — LEFT: 3D INTERACTIVE PHONE | RIGHT: SLOGAN + 3-SOURCE DOWNLOAD BAR
          ========================================================================= -->
     <section id="home" class="pt-8 pb-14 sm:pt-12 sm:pb-20 lg:py-16 px-4 sm:px-6 lg:px-10 xl:px-12">
       <div class="w-full max-w-[1720px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14 items-center">
@@ -1265,7 +1384,7 @@
                           <span class="font-mono text-[10px] text-[#94ABA1]">Yesterday</span>
                         </div>
                         <span class="text-[11.5px] text-[#94ABA1] block truncate">
-                          📷 Photo · Custom Gallery Wallpaper
+                          Photo · Custom Gallery Wallpaper
                         </span>
                       </div>
                     </div>
@@ -1280,7 +1399,7 @@
                           <span class="font-mono text-[10px] text-[#94ABA1]">Yesterday</span>
                         </div>
                         <span class="text-[11.5px] text-[#94ABA1] block truncate">
-                          📊 Weekend trip plan? (5 votes)
+                          Poll · Weekend trip plan? (5 votes)
                         </span>
                       </div>
                     </div>
@@ -1295,14 +1414,14 @@
                           <span class="font-mono text-[10px] text-[#94ABA1]">Tue</span>
                         </div>
                         <span class="text-[11.5px] text-[#94ABA1] block truncate">
-                          🎤 Voice message (0:24)
+                          Voice note (0:24) · Opus HD
                         </span>
                       </div>
                     </div>
 
                     <div class="p-3.5 text-center">
                       <button type="button" data-open-chat class="text-[11px] font-bold text-[#00E676] bg-[#00A859]/18 hover:bg-[#00A859]/30 px-3.5 py-1.5 rounded-full border border-[#00E676]/35 transition cursor-pointer">
-                        👆 Tap Priya to try live interactive chat
+                        Tap Priya to try live interactive chat →
                       </button>
                     </div>
                   </div>
@@ -1365,7 +1484,7 @@
                     </div>
                     <div class="p-4 text-center">
                       <button type="button" data-open-call="Priya Sharma" class="text-[11px] font-bold text-white bg-gradient-to-r from-[#00A859] to-[#007A40] px-4 py-2 rounded-full shadow-lg cursor-pointer">
-                        ✨ Preview HD Call, Studio Beauty &amp; Ring Light
+                        Preview HD Call, Beauty &amp; PiP →
                       </button>
                     </div>
                   </div>
@@ -1395,7 +1514,7 @@
                     <!-- Interactive Poll Bubble -->
                     <div class="p-bubble in" style="width:86%;">
                       <div class="font-bold text-[11.5px] mb-1.5">
-                        📊 Favourite <span class="live-version-tag">latest</span> feature?
+                        Poll: Favourite <span class="live-version-tag">latest</span> feature?
                       </div>
                       <div class="space-y-1.5">
                         <button type="button" class="poll-opt w-full text-left bg-black/30 rounded-lg px-2 py-1.5 border border-white/10 hover:border-[#00E676]/60 transition cursor-pointer" data-poll="0">
@@ -1430,6 +1549,9 @@
                     <div class="flex-1 bg-[#1F2C34] h-9 rounded-full px-3 flex items-center gap-2 border border-white/10">
                       <button type="button" id="pEmojiBtn" class="text-[#94ABA1] hover:text-[#00E676] text-sm cursor-pointer" aria-label="Emoji">☺</button>
                       <input type="text" id="pChatInput" placeholder="Message" autocomplete="off" class="flex-1 bg-transparent border-none outline-none text-white text-xs min-w-0 placeholder:text-[#94ABA1]" />
+                      <button type="button" id="pUploadDemoBtn" class="text-[#94ABA1] hover:text-[#00E676] cursor-pointer" title="Try In-Bubble Media Upload Ring" aria-label="Simulate inline media upload">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+                      </button>
                     </div>
                     <button type="button" id="pSendBtn" class="w-9 h-9 rounded-full bg-[#00A859] hover:bg-[#00C86B] text-white text-xs font-bold flex items-center justify-center shrink-0 cursor-pointer transition" aria-label="Send">➤</button>
                   </div>
@@ -1458,18 +1580,18 @@
                   </div>
                   <div class="text-center">
                     <span class="text-[10px] bg-black/30 px-3 py-1 rounded-full text-white/90 border border-white/15">
-                      👁 24-Hour Status · Saved Contacts Only
+                      24-Hour Status · Saved Contacts Only
                     </span>
                   </div>
                 </div>
 
-                <!-- HD VIDEO CALL + STUDIO BEAUTY + VIRTUAL RING LIGHT OVERLAY -->
+                <!-- HD VIDEO CALL + STUDIO BEAUTY + VIRTUAL RING LIGHT + INTERACTIVE PiP -->
                 <div class="p-overlay vc-filter-natural" id="pCallOverlay" style="background: radial-gradient(circle at 50% 28%, #0F4036, #070E13 76%);">
                   <div class="flex items-start justify-between gap-2">
                     <div>
-                      <div class="text-[10px] text-white/70">🔒 DTLS-SRTP · TURNS:5349</div>
+                      <div class="text-[10px] text-white/70">DTLS-SRTP · TURNS:5349</div>
                       <div class="font-display font-bold text-lg text-white mt-0.5" id="vcCallerName">Priya Sharma</div>
-                      <div class="font-mono text-[11px] font-semibold text-[#8CEAD1]">00:42 · Fluid 24fps</div>
+                      <div class="font-mono text-[11px] font-semibold text-[#8CEAD1]"><span id="vcCallTimer">00:42</span> · Fluid 24fps</div>
                     </div>
                     <div class="flex flex-col items-end gap-1.5">
                       <button type="button" id="vcFilterBtn" class="bg-[#00C882] text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow cursor-pointer">
@@ -1492,29 +1614,45 @@
                       <span class="wave-bar" style="animation-delay:0.2s;"></span>
                       <span class="wave-bar" style="animation-delay:0.35s;"></span>
                     </div>
-                    <p class="text-[10.5px] text-white/85 mt-2 bg-black/35 px-3 py-1 rounded-full border border-white/10">
-                      Tap top-right to test Studio Beauty &amp; Ring Light
+                    <p id="vcHintPill" class="text-[10.5px] text-white/85 mt-2 bg-black/35 px-3 py-1 rounded-full border border-white/10">
+                      Tap Beauty, Ring Light or PiP to test live
                     </p>
                   </div>
 
-                  <div class="bg-[#12202A]/92 border border-white/15 rounded-3xl px-3 py-3 flex items-center justify-around text-xs font-bold">
-                    <span class="w-10 h-10 rounded-full bg-white text-[#070E13] flex items-center justify-center">🔊</span>
-                    <span class="w-10 h-10 rounded-full bg-white/15 text-white flex items-center justify-center">PiP</span>
-                    <span class="w-10 h-10 rounded-full bg-white/15 text-white flex items-center justify-center">🎥</span>
-                    <span class="w-10 h-10 rounded-full bg-white/15 text-white flex items-center justify-center">🎤</span>
-                    <button type="button" id="vcEndBtn" class="w-11 h-11 rounded-full bg-[#FF3B30] text-white flex items-center justify-center text-sm shadow-lg cursor-pointer" aria-label="End Preview Call">✕</button>
+                  <div class="bg-[#12202A]/92 border border-white/15 rounded-3xl px-2.5 py-3 flex items-center justify-around text-xs font-bold">
+                    <button type="button" id="vcSpeakerBtn" class="p-ctrl-btn is-active" title="Toggle Speaker" aria-label="Toggle Speaker">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                    </button>
+                    <button type="button" id="vcPipBtn" class="p-ctrl-btn font-mono text-[10px] font-extrabold" title="Minimize to Floating PiP Window" aria-label="Minimize to PiP">PiP</button>
+                    <button type="button" id="vcCamBtn" class="p-ctrl-btn" title="Toggle Camera" aria-label="Toggle Camera">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                    </button>
+                    <button type="button" id="vcMicBtn" class="p-ctrl-btn" title="Toggle Microphone" aria-label="Toggle Microphone">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                    </button>
+                    <button type="button" id="vcEndBtn" class="w-11 h-11 rounded-full bg-[#FF3B30] hover:bg-rose-500 text-white flex items-center justify-center text-sm shadow-lg cursor-pointer transition" aria-label="End Preview Call">✕</button>
                   </div>
+                </div>
+
+                <!-- FLOATING MINI PiP CALL WINDOW -->
+                <div class="p-pip-mini" id="pPipMini" role="button" tabindex="0" aria-label="Expand Floating PiP Call Window">
+                  <div class="w-full flex items-center justify-between text-[9px] font-mono text-[#00E676]">
+                    <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-[#00E676] animate-pulse"></span>PiP</span>
+                    <span id="vcPipTimer">00:42</span>
+                  </div>
+                  <div class="w-11 h-11 rounded-full bg-gradient-to-br from-[#00C86B] to-[#0E3A40] border border-[#00E676]/60 flex items-center justify-center font-display font-extrabold text-base text-white">P</div>
+                  <span class="text-[9.5px] font-bold text-white/90">Tap to Expand</span>
                 </div>
               </div>
             </div>
           </div>
 
           <p class="text-xs mt-4 font-medium text-center max-w-xs" style="color: var(--text-muted);">
-            ✨ Interactive 3D preview — tap Priya, vote on polls, or test Studio Beauty &amp; Virtual Ring Light!
+            Interactive 3D preview — tap Priya, test the <strong>📎 upload ring</strong>, Beauty, Ring Light &amp; <strong>PiP minimize</strong>!
           </p>
         </div>
 
-        <!-- RIGHT 7 COLS (Desktop): TOP ICONIC SLOGAN + DEDICATED DOWNLOAD COMMAND BAR BELOW -->
+        <!-- RIGHT 7 COLS (Desktop): TOP ICONIC SLOGAN + 3-SOURCE VERIFIED DOWNLOAD BAR -->
         <div class="order-1 lg:order-2 lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6">
           <!-- Live Release Pill -->
           <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
@@ -1526,7 +1664,7 @@
               <span id="heroVersionBadge">Official Android Release Live</span>
             </div>
             <span class="font-mono text-[11px] font-bold px-3 py-1.5 rounded-full border" style="background: var(--glass-bg); border-color: var(--glass-border); color: var(--text-secondary);">
-              🇮🇳 Made in India by Velqur
+              Made in India by Velqur
             </span>
           </div>
 
@@ -1541,62 +1679,82 @@
             </p>
           </div>
 
-          <!-- DEDICATED FROSTED DOWNLOAD COMMAND BAR (DIRECT APK + OFFICIAL UPTODOWN STORE) -->
+          <!-- DEDICATED FROSTED DOWNLOAD COMMAND BAR (DIRECT APK + PHONEPE APPSTORE + UPTODOWN) -->
           <div class="download-dock w-full p-5 sm:p-6 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b" style="border-color: var(--glass-border);">
               <div class="flex items-center gap-2.5">
                 <span class="w-2.5 h-2.5 rounded-full bg-hc-neon"></span>
-                <span class="font-mono text-[11px] font-bold uppercase tracking-[0.14em]" style="color: var(--hc-neon);">Official Verified Android Downloads</span>
+                <span class="font-mono text-[11px] font-bold uppercase tracking-[0.14em]" style="color: var(--hc-neon);">3 Official Verified Android Sources</span>
               </div>
               <span id="heroMetaInfo" class="font-mono text-[11px] font-semibold" style="color: var(--text-muted);">Android 8.0–16 · arm64-v8a · 100% Free</span>
             </div>
 
-            <!-- Action Row (Balanced 2-Col Primary Download Pair — Zero Cramping!) -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <!-- Primary Glossy Green Direct APK CTA -->
+            <!-- Action Stack: Full-Width Signed APK + Balanced 2-Col Official Stores -->
+            <div class="space-y-3">
               <a
                 id="heroDownloadBtn"
                 href="https://github.com/Velqur/haalchaal-apk/releases/latest"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn-hc-primary px-5 py-3.5 inline-flex items-center justify-center gap-3"
+                class="btn-hc-primary w-full px-6 py-3.5 inline-flex items-center justify-center gap-3.5"
               >
                 <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.42.42 0 0 0-.15-.57.42.42 0 0 0-.57.15L16.85 9.1a11.3 11.3 0 0 0-9.7 0L5.28 5.88a.42.42 0 0 0-.57-.15.42.42 0 0 0-.15.57L6.4 9.48A10.67 10.67 0 0 0 1 18.5h22a10.67 10.67 0 0 0-5.4-9.02ZM7 15.25a1.25 1.25 0 1 1 1.25-1.25A1.25 1.25 0 0 1 7 15.25Zm10 0a1.25 1.25 0 1 1 1.25-1.25A1.25 1.25 0 0 1 17 15.25Z"/></svg>
                 <span class="text-left leading-tight">
-                  <span id="heroDownloadLabel" class="block text-sm sm:text-[15.5px] font-extrabold">Download Official APK</span>
-                  <span id="heroDownloadSub" class="block font-mono text-[10.5px] opacity-90">Direct Signed Release · Free ↓</span>
+                  <span id="heroDownloadLabel" class="block text-sm sm:text-base font-extrabold">Download Official APK</span>
+                  <span id="heroDownloadSub" class="block font-mono text-[10.5px] opacity-90">Direct Signed Release · arm64-v8a · Free ↓</span>
                 </span>
               </a>
 
-              <!-- Official Uptodown Store CTA -->
-              <a
-                href="https://haal-chaal.en.uptodown.com/android"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-hc-glass px-5 py-3.5 inline-flex items-center justify-center gap-3"
-                style="border-color: rgba(0, 170, 213, 0.45);"
-                title="Download Haal Chaal on Official Uptodown Store"
-              >
-                <span class="w-8 h-8 rounded-full bg-[#00AAD5]/15 text-[#00AAD5] flex items-center justify-center shrink-0">
-                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 6 8l6 6 6-6-6-6Zm0 10.2L4.2 14 12 22l7.8-8-7.8-1.8Z"/></svg>
-                </span>
-                <span class="text-left leading-tight">
-                  <span class="block text-sm sm:text-[15px] font-extrabold">Get on Uptodown</span>
-                  <span class="block font-mono text-[10.5px]" style="color: var(--text-muted);">Official Verified Store ↗</span>
-                </span>
-              </a>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <!-- Official PhonePe Appstore CTA -->
+                <a
+                  href="https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-hc-glass btn-phonepe px-5 py-3 inline-flex items-center justify-center gap-3"
+                  title="Download Haal Chaal on Official PhonePe Appstore"
+                >
+                  <span class="w-8 h-8 rounded-full bg-purple-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0 shadow" aria-hidden="true">पे</span>
+                  <span class="text-left leading-tight">
+                    <span class="block text-sm font-extrabold">PhonePe Appstore</span>
+                    <span class="block font-mono text-[10.5px]" style="color: var(--text-muted);">Verified Indian Store ↗</span>
+                  </span>
+                </a>
+
+                <!-- Official Uptodown Store CTA -->
+                <a
+                  href="https://haal-chaal.en.uptodown.com/android"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-hc-glass btn-uptodown px-5 py-3 inline-flex items-center justify-center gap-3"
+                  title="Download Haal Chaal on Official Uptodown Store"
+                >
+                  <span class="w-8 h-8 rounded-full bg-[#00AAD5]/15 text-[#00AAD5] flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 6 8l6 6 6-6-6-6Zm0 10.2L4.2 14 12 22l7.8-8-7.8-1.8Z"/></svg>
+                  </span>
+                  <span class="text-left leading-tight">
+                    <span class="block text-sm font-extrabold">Get on Uptodown</span>
+                    <span class="block font-mono text-[10.5px]" style="color: var(--text-muted);">Official Verified Store ↗</span>
+                  </span>
+                </a>
+              </div>
             </div>
 
-            <!-- Trust Pills + Secondary Links Inside Dock -->
-            <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-between gap-x-5 gap-y-2 text-xs font-semibold" style="color: var(--text-secondary);">
+            <!-- Trust Pills + Viral Share & Copy Link -->
+            <div class="pt-1 flex flex-wrap items-center justify-center lg:justify-between gap-x-4 gap-y-2 text-xs font-semibold" style="color: var(--text-secondary);">
               <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1.5">
                 <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-hc-neon"></span>End-to-End Encrypted</span>
-                <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-cyan-400"></span>Zero-Freeze HD + System PiP</span>
+                <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-cyan-400"></span>Zero-Freeze HD + PiP</span>
                 <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Zero Ad Trackers</span>
               </div>
-              <a href="#features" data-scroll-target="features" class="font-mono text-[11px] font-bold text-hc-neon hover:underline">
-                Explore All Features ↓
-              </a>
+              <div class="flex items-center gap-2">
+                <button type="button" data-copy-portal class="px-2.5 py-1 rounded-lg border font-mono text-[10.5px] font-bold hover:border-hc-neon transition cursor-pointer" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">
+                  Copy Link
+                </button>
+                <button type="button" data-share-wa class="px-2.5 py-1 rounded-lg border font-mono text-[10.5px] font-bold bg-[#25D366]/15 border-[#25D366]/45 text-[#4ADE80] hover:bg-[#25D366]/25 transition cursor-pointer">
+                  Share on WhatsApp
+                </button>
+              </div>
             </div>
           </div>
 
@@ -1730,7 +1888,7 @@
     <section id="security" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-10 xl:px-12 border-t" style="border-color: var(--glass-border);">
       <div class="w-full max-w-[1720px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-5 reveal">
-          <div class="section-tag mb-4">🛡 Privacy Architecture</div>
+          <div class="section-tag mb-4">Privacy Architecture</div>
           <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight leading-tight mb-4">
             Privacy Is Built Into <span class="text-gradient">Every Packet.</span>
           </h2>
@@ -1744,28 +1902,40 @@
 
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal">
           <div class="glass-panel p-6">
-            <h3 class="font-display font-bold text-base mb-2 flex items-center gap-2"><span class="text-hc-neon">🔒</span>Encrypted Calls &amp; Chats</h3>
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-hc-neon flex items-center justify-center mb-3">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-base mb-2">Encrypted Calls &amp; Chats</h3>
             <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
               Voice &amp; video media streams are protected with DTLS-SRTP encryption over Unified-Plan WebRTC, while sessions use KeyStore-backed token storage and 365-day sliding refresh protection.
             </p>
           </div>
 
           <div class="glass-panel p-6">
-            <h3 class="font-display font-bold text-base mb-2 flex items-center gap-2"><span class="text-cyan-400">🛡</span>Contacts-Only Status &amp; Isolation</h3>
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center mb-3">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-base mb-2">Contacts-Only Status &amp; Isolation</h3>
             <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
               Your 24-hour status stories stay strictly within saved phonebook contacts, and per-account namespaced Hive storage ensures zero local cache leakage when switching accounts.
             </p>
           </div>
 
           <div class="glass-panel p-6">
-            <h3 class="font-display font-bold text-base mb-2 flex items-center gap-2"><span class="text-amber-400">⏱</span>Disappearing &amp; View Once</h3>
+            <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-3">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-base mb-2">Disappearing &amp; View Once</h3>
             <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
               Enable per-chat disappearing message timers (24h, 7d, or 90d), send View Once photos/videos, and lock the app behind native Android biometric or PIN authentication.
             </p>
           </div>
 
           <div class="glass-panel p-6">
-            <h3 class="font-display font-bold text-base mb-2 flex items-center gap-2"><span class="text-purple-400">📡</span>Glare-Free 5G ↔ Wi-Fi Handover</h3>
+            <div class="w-10 h-10 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center mb-3">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-base mb-2">Glare-Free 5G ↔ Wi-Fi Handover</h3>
             <p class="text-xs sm:text-sm leading-relaxed" style="color: var(--text-secondary);">
               Native ConnectivityManager monitoring, 25-second reconnect grace, automatic ICE restarts, and Opus FEC audio ensure calls survive elevators, indoor dead zones, and patchy 4G.
             </p>
@@ -1775,12 +1945,12 @@
     </section>
 
     <!-- =========================================================================
-         5. APP SPECIFICATIONS, COMPATIBILITY & NETWORK MATRIX
+         5. APP SPECIFICATIONS, COMPATIBILITY & ARCHITECTURE COMPARISON TABLE
          ========================================================================= -->
     <section id="specs" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-10 xl:px-12 border-t" style="border-color: var(--glass-border);">
       <div class="w-full max-w-[1720px] mx-auto">
         <div class="text-center max-w-2xl mx-auto mb-12 reveal">
-          <div class="section-tag mb-4">⚙ Technical Specifications</div>
+          <div class="section-tag mb-4">Technical Specifications</div>
           <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight mb-3">
             App Info &amp; <span class="text-gradient">Android Compatibility</span>
           </h2>
@@ -1827,8 +1997,9 @@
                 <span style="color: var(--text-muted);">Official Distribution</span>
                 <span class="font-mono text-xs text-right">
                   haalchaal.velqur.in ·
-                  <a href="https://haal-chaal.en.uptodown.com/android" target="_blank" rel="noopener noreferrer" class="text-hc-neon hover:underline font-bold">Uptodown ↗</a>
-                  · GitHub
+                  <a href="https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/" target="_blank" rel="noopener noreferrer" class="text-purple-400 hover:underline font-bold">PhonePe ↗</a> ·
+                  <a href="https://haal-chaal.en.uptodown.com/android" target="_blank" rel="noopener noreferrer" class="text-hc-neon hover:underline font-bold">Uptodown ↗</a> ·
+                  GitHub
                 </span>
               </div>
             </div>
@@ -1873,6 +2044,52 @@
             </div>
           </div>
         </div>
+
+        <!-- Factual Architecture Comparison Table -->
+        <div class="glass-panel mt-6 overflow-hidden reveal">
+          <div class="px-6 py-4 border-b flex flex-wrap items-center justify-between gap-2" style="border-color: var(--glass-border); background: var(--glass-subtle);">
+            <h3 class="font-display font-bold text-base sm:text-lg">Why Choose Haal Chaal?</h3>
+            <span class="font-mono text-[10.5px] font-bold uppercase tracking-wider text-hc-neon">Built Lean for Real Android Hardware</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead class="font-mono text-[11px] uppercase border-b" style="border-color: var(--glass-border); color: var(--text-muted);">
+                <tr>
+                  <th class="px-6 py-3">Capability</th>
+                  <th class="px-6 py-3 text-hc-neon">Haal Chaal (Velqur)</th>
+                  <th class="px-6 py-3">Typical Bloated Chat Apps</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y" style="border-color: var(--glass-border); color: var(--text-secondary);">
+                <tr>
+                  <td class="px-6 py-3 font-semibold" style="color: var(--text-primary);">In-App Ad SDKs &amp; Trackers</td>
+                  <td class="px-6 py-3 font-bold text-hc-neon">0 Ad SDKs · 0 Trackers</td>
+                  <td class="px-6 py-3">Promoted feeds &amp; cross-app telemetry</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-3 font-semibold" style="color: var(--text-primary);">Low-Light Video Calling</td>
+                  <td class="px-6 py-3 font-bold text-hc-neon">5-Preset GPU Beauty + Virtual Ring Light</td>
+                  <td class="px-6 py-3">Basic unlit camera feed</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-3 font-semibold" style="color: var(--text-primary);">Call Thermal &amp; Signal Stability</td>
+                  <td class="px-6 py-3 font-bold text-hc-neon">5-Tier 24fps Adaptive + TURNS:5349</td>
+                  <td class="px-6 py-3">Heavy heat &amp; freezes on weak 4G</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-3 font-semibold" style="color: var(--text-primary);">Multitasking During Calls</td>
+                  <td class="px-6 py-3 font-bold text-hc-neon">3-Size Floating Window + Native System PiP</td>
+                  <td class="px-6 py-3">Fixed small box or dropped view</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-3 font-semibold" style="color: var(--text-primary);">Offline Inbox &amp; Mini-Games</td>
+                  <td class="px-6 py-3 font-bold text-hc-neon">0ms Disk Cache + Classic Ludo &amp; Snake</td>
+                  <td class="px-6 py-3">Spinners &amp; paid add-ons</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1883,7 +2100,7 @@
       <div class="w-full max-w-[1720px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
         <div class="lg:col-span-7 glass-panel p-6 sm:p-9 reveal">
           <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-            <div class="section-tag">🚀 Latest Release</div>
+            <div class="section-tag">Latest Release</div>
             <div class="flex items-center gap-2.5">
               <span id="changelogDateText" class="font-mono text-xs" style="color: var(--text-muted);">Synced with GitHub</span>
               <span id="changelogVersionText" class="font-mono text-xs font-extrabold px-3 py-1 rounded-full bg-hc-green/20 text-hc-neon border border-hc-neon/30">Latest</span>
@@ -1918,7 +2135,7 @@
               </div>
             </div>
             <div class="flex gap-3.5 items-start">
-              <span class="w-7 h-7 rounded-xl bg-hc-green/20 text-hc-neon flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">🎮</span>
+              <span class="w-7 h-7 rounded-xl bg-hc-green/20 text-hc-neon flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">★</span>
               <div>
                 <p class="font-bold">Universal Dark Mode, Native OS Call Tones &amp; Offline Mini-Games</p>
                 <p class="text-xs sm:text-sm mt-0.5 leading-relaxed" style="color: var(--text-secondary);">100% native system ringtone &amp; call tones, custom gallery chat wallpapers, edge-to-edge adaptive icon, plus playable offline Classic Ludo &amp; Retro Snake.</p>
@@ -1936,7 +2153,7 @@
 
         <!-- 3-Step Install Guide -->
         <div class="lg:col-span-5 glass-panel p-6 sm:p-9 reveal">
-          <div class="section-tag mb-5">📲 Quick Install</div>
+          <div class="section-tag mb-5">Quick Install</div>
           <h3 class="font-display font-extrabold text-2xl mb-6">Ready in 30 Seconds</h3>
 
           <ol class="space-y-5 text-sm">
@@ -1944,7 +2161,7 @@
               <span class="w-8 h-8 rounded-full bg-gradient-to-br from-[#00E676] to-[#007A40] text-white font-extrabold flex items-center justify-center shrink-0 text-sm shadow">1</span>
               <div>
                 <p class="font-bold">Download the Official Signed APK</p>
-                <p class="text-xs sm:text-sm mt-0.5 leading-relaxed" style="color: var(--text-secondary);">Tap Download below to fetch the verified <code class="font-mono text-xs text-hc-neon">arm64-v8a</code> release directly from <code class="font-mono text-xs">Velqur/haalchaal-apk</code> or our Uptodown Store listing.</p>
+                <p class="text-xs sm:text-sm mt-0.5 leading-relaxed" style="color: var(--text-secondary);">Tap Download below to fetch the verified <code class="font-mono text-xs text-hc-neon">arm64-v8a</code> release from <code class="font-mono text-xs">Velqur/haalchaal-apk</code>, our <strong style="color: var(--text-primary);">PhonePe Appstore</strong> listing, or <strong style="color: var(--text-primary);">Uptodown</strong>.</p>
               </div>
             </li>
             <li class="flex gap-3.5 items-start">
@@ -1979,7 +2196,7 @@
          ========================================================================= -->
     <section id="upcoming" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-10 xl:px-12 border-t" style="border-color: var(--glass-border);">
       <div class="w-full max-w-[1720px] mx-auto text-center">
-        <div class="section-tag mb-4">🧭 What's Next</div>
+        <div class="section-tag mb-4">What's Next</div>
         <h2 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight mb-4">
           Upcoming <span class="text-gradient">Innovations</span>
         </h2>
@@ -1991,7 +2208,9 @@
           <div class="glass-panel glass-spotlight p-7 reveal">
             <div class="relative z-10">
               <div class="flex items-center justify-between mb-4">
-                <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-hc-neon flex items-center justify-center text-xl font-bold">👥</div>
+                <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-hc-neon flex items-center justify-center">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
                 <span class="font-mono text-[10px] font-bold uppercase px-2.5 py-1 rounded-full bg-emerald-500/15 text-hc-neon border border-emerald-400/25">Active Sprint</span>
               </div>
               <h3 class="font-display font-bold text-xl mb-2">Group Chats &amp; Group Calls</h3>
@@ -2002,7 +2221,9 @@
           <div class="glass-panel glass-spotlight p-7 reveal">
             <div class="relative z-10">
               <div class="flex items-center justify-between mb-4">
-                <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-xl font-bold">📢</div>
+                <div class="w-12 h-12 rounded-2xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+                </div>
                 <span class="font-mono text-[10px] font-bold uppercase px-2.5 py-1 rounded-full bg-cyan-500/15 text-cyan-400 border border-cyan-400/25">Planned</span>
               </div>
               <h3 class="font-display font-bold text-xl mb-2">Community Posts &amp; Channels</h3>
@@ -2013,7 +2234,9 @@
           <div class="glass-panel glass-spotlight p-7 reveal">
             <div class="relative z-10">
               <div class="flex items-center justify-between mb-4">
-                <div class="w-12 h-12 rounded-2xl bg-purple-500/15 text-purple-400 flex items-center justify-center text-xl font-bold">💻</div>
+                <div class="w-12 h-12 rounded-2xl bg-purple-500/15 text-purple-400 flex items-center justify-center">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
                 <span class="font-mono text-[10px] font-bold uppercase px-2.5 py-1 rounded-full bg-purple-500/15 text-purple-400 border border-purple-400/25">Roadmap</span>
               </div>
               <h3 class="font-display font-bold text-xl mb-2">Linked Web &amp; Desktop Companion</h3>
@@ -2030,7 +2253,7 @@
     <section id="download" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-10 xl:px-12 border-t" style="border-color: var(--glass-border);">
       <div class="w-full max-w-[1720px] mx-auto space-y-12">
 
-        <!-- Dedicated Official Download Card (Cleanly Stacked Centered Icon + Badge + Crisp SVGs) -->
+        <!-- Dedicated Official Download Card -->
         <div class="download-dock p-7 sm:p-12 text-center reveal">
           <div class="flex flex-col items-center justify-center gap-4 mb-5">
             <div class="flex items-center justify-center w-16 h-16 rounded-[20px] border shadow-xl brand-img-shell" style="width:64px;height:64px;background: var(--bg-surface); border-color: var(--glass-border-hover);">
@@ -2058,7 +2281,7 @@
             Ready to Ask <span class="text-gradient">Kya Haal Chaal?</span>
           </h2>
           <p class="text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed" style="color: var(--text-secondary);">
-            Download the verified, unmodified signed Android APK directly from Velqur's GitHub Releases or our official Uptodown Store listing — 100% free, zero ad SDKs, and preserves existing chats on upgrade.
+            Download the verified, unmodified signed Android APK directly from Velqur's GitHub Releases, our official <strong style="color: var(--text-primary);">PhonePe Appstore</strong> listing, or <strong style="color: var(--text-primary);">Uptodown</strong> — 100% free, zero ad SDKs, and preserves existing chats on upgrade.
           </p>
 
           <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-3.5 max-w-md sm:max-w-none mx-auto">
@@ -2077,11 +2300,24 @@
             </a>
 
             <a
+              href="https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-hc-glass btn-phonepe px-6 py-3.5 inline-flex items-center justify-center gap-3"
+              title="Download Haal Chaal on Official PhonePe Appstore"
+            >
+              <span class="w-8 h-8 rounded-full bg-purple-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0 shadow" aria-hidden="true">पे</span>
+              <span class="text-left leading-tight">
+                <span class="block text-sm sm:text-[15px] font-extrabold">PhonePe Appstore</span>
+                <span class="block font-mono text-[10.5px]" style="color: var(--text-muted);">Verified Indian Store ↗</span>
+              </span>
+            </a>
+
+            <a
               href="https://haal-chaal.en.uptodown.com/android"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn-hc-glass px-6 py-3.5 inline-flex items-center justify-center gap-3"
-              style="border-color: rgba(0, 170, 213, 0.45);"
+              class="btn-hc-glass btn-uptodown px-6 py-3.5 inline-flex items-center justify-center gap-3"
             >
               <span class="w-8 h-8 rounded-full bg-[#00AAD5]/15 text-[#00AAD5] flex items-center justify-center shrink-0">
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 6 8l6 6 6-6-6-6Zm0 10.2L4.2 14 12 22l7.8-8-7.8-1.8Z"/></svg>
@@ -2143,7 +2379,7 @@
             </p>
           </article>
 
-          <!-- 8-Question FAQ Accordion Inside Symmetrical Matching Glass Panel -->
+          <!-- 8-Question FAQ Accordion -->
           <div id="faq" class="xl:col-span-6 glass-panel p-7 sm:p-10 reveal space-y-3">
             <div class="mb-4">
               <div class="section-tag mb-4">
@@ -2171,7 +2407,7 @@
                 <svg class="w-4 h-4 faq-chevron text-hc-neon shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </summary>
               <p class="mt-3 pt-3 border-t text-xs sm:text-sm leading-relaxed" style="border-color: var(--glass-border); color: var(--text-secondary);">
-                Always download Haal Chaal exclusively from this official portal (<strong style="color: var(--text-primary);">haalchaal.velqur.in</strong>), our verified <a href="https://haal-chaal.en.uptodown.com/android" target="_blank" rel="noopener noreferrer" class="text-hc-neon underline font-semibold">Uptodown Store listing</a>, or Velqur's official GitHub releases at <a href="https://github.com/Velqur/haalchaal-apk/releases" target="_blank" rel="noopener noreferrer" class="text-hc-neon underline font-mono text-xs">github.com/Velqur/haalchaal-apk/releases</a> so you always get a verified, signed <code class="font-mono text-xs">arm64-v8a</code> build.
+                Always download Haal Chaal exclusively from this official portal (<strong style="color: var(--text-primary);">haalchaal.velqur.in</strong>), our verified <a href="https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/" target="_blank" rel="noopener noreferrer" class="text-purple-400 underline font-semibold">PhonePe Appstore listing</a>, our verified <a href="https://haal-chaal.en.uptodown.com/android" target="_blank" rel="noopener noreferrer" class="text-hc-neon underline font-semibold">Uptodown Store listing</a>, or Velqur's official GitHub releases at <a href="https://github.com/Velqur/haalchaal-apk/releases" target="_blank" rel="noopener noreferrer" class="text-hc-neon underline font-mono text-xs">github.com/Velqur/haalchaal-apk/releases</a> so you always get a verified, signed <code class="font-mono text-xs">arm64-v8a</code> build.
               </p>
             </details>
 
@@ -2237,39 +2473,54 @@
           </div>
         </div>
 
-        <!-- Clean Velqur Ecosystem Bridge -->
-        <div class="glass-panel p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 reveal">
-          <div class="flex items-center gap-4 min-w-0">
-            <span
-              class="brand-img-shell w-14 h-14 rounded-2xl border flex items-center justify-center shrink-0"
-              style="width:56px;height:56px;background: var(--bg-surface); border-color: var(--glass-border);"
-            >
-              <img
-                src="logo.png"
-                width="56"
-                height="56"
-                alt="Velqur Studio Logo"
-                loading="lazy"
-                decoding="async"
-                class="brand-img-live w-full h-full object-contain p-1.5"
-                onload="this.classList.add('is-loaded')"
-                onerror="this.style.display='none'"
-              />
-              <span class="brand-img-fallback font-display font-extrabold text-base text-hc-neon">V</span>
-            </span>
-            <div class="min-w-0">
-              <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-hc-neon">Part of the Velqur Ecosystem</div>
-              <h3 class="font-display font-bold text-lg sm:text-xl">Explore Velqur HQ &amp; 7 Free Client-Side Web Tools</h3>
-              <p class="text-xs sm:text-sm mt-0.5" style="color: var(--text-secondary);">Compress PDF &amp; Photo, Indian UPI QR Studio, CSPRNG Dev Utils, 260+ SSH Commands, AI Prompts, Crypto &amp; SIP ROI, and 3D Rubik's Cube Solver.</p>
+        <!-- Auto-Synced Velqur Ecosystem Bridge (Animated Velqur V + All 10 Live Tools!) -->
+        <div class="glass-panel p-6 sm:p-8 space-y-5 reveal">
+          <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div class="flex items-center gap-4 min-w-0">
+              <span
+                class="w-14 h-14 rounded-2xl border flex items-center justify-center p-2.5 overflow-hidden shrink-0"
+                style="width:56px;height:56px;background: var(--bg-surface); border-color: var(--glass-border-hover);"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 100 100" class="vq-mark w-full h-full block" role="img" aria-label="Velqur Studio Logo">
+                  <defs><clipPath id="vqHcEco"><path d="M22 24 L42 24 L64 73.5 L54 96 Z M106 24 L86 24 L54 96 L74 96 Z"/></clipPath></defs>
+                  <g transform="translate(0,4)">
+                    <path class="vq-fill vq-l" d="M22 24 L42 24 L64 73.5 L54 96 Z"/>
+                    <path class="vq-fill vq-r" d="M106 24 L86 24 L54 96 L74 96 Z"/>
+                    <g clip-path="url(#vqHcEco)"><rect class="vq-shine-bar vq-sh" x="0" y="16" width="34" height="90"/></g>
+                    <path class="vq-stroke vq-sl" d="M22 24 L42 24 L64 73.5 L54 96 Z" fill="none" stroke-width="2.2" stroke-linejoin="round" pathLength="100"/>
+                    <path class="vq-stroke vq-sr" d="M106 24 L86 24 L54 96 L74 96 Z" fill="none" stroke-width="2.2" stroke-linejoin="round" pathLength="100"/>
+                    <circle class="vq-core vq-c" cx="64" cy="86.5" r="3.6"/>
+                  </g>
+                </svg>
+              </span>
+              <div class="min-w-0">
+                <div class="font-mono text-[10px] font-bold uppercase tracking-widest text-hc-neon">Part of the Velqur Ecosystem</div>
+                <h3 class="font-display font-bold text-lg sm:text-xl">Explore Velqur HQ &amp; <span class="js-tool-count">10</span> Free Client-Side Web Tools</h3>
+                <p class="text-xs sm:text-sm mt-0.5" style="color: var(--text-secondary);">Zero-server browser utilities — Free PDF Tools, Compress PDF/Photo, Link Downloader, UPI QR Studio, Animated Logo Maker, Dev Utils, 260+ SSH, AI Prompts, Crypto/SIP &amp; 3D Cube Solver.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0 w-full md:w-auto">
+              <a href="https://velqur.in/" class="btn-hc-glass px-5 py-2.5 text-xs sm:text-sm flex-1 md:flex-initial inline-flex items-center justify-center gap-1.5">velqur.in ↗</a>
+              <a href="https://tools.velqur.in/" class="btn-hc-primary px-5 py-2.5 text-xs sm:text-sm flex-1 md:flex-initial inline-flex items-center justify-center gap-1.5">tools.velqur.in ↗</a>
             </div>
           </div>
-          <div class="flex flex-wrap gap-3 shrink-0 w-full md:w-auto">
-            <a href="https://velqur.in/" class="btn-hc-glass px-5 py-2.5 text-xs sm:text-sm flex-1 md:flex-initial inline-flex items-center justify-center gap-1.5">velqur.in ↗</a>
-            <a href="https://tools.velqur.in/" class="btn-hc-primary px-5 py-2.5 text-xs sm:text-sm flex-1 md:flex-initial inline-flex items-center justify-center gap-1.5">tools.velqur.in ↗</a>
+
+          <!-- Auto-Synced Cross-Subdomain Tool Chips (Googlebot + User Friendly!) -->
+          <div id="hcEcoToolsGrid" class="pt-4 border-t grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 text-xs font-semibold" style="border-color: var(--glass-border);">
+            <a href="https://tools.velqur.in/pdf-tools" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Free PDF Tools</a>
+            <a href="https://tools.velqur.in/compress-pdf-photo" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Compress PDF/Photo</a>
+            <a href="https://tools.velqur.in/link-downloader" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Link Downloader</a>
+            <a href="https://tools.velqur.in/qr-studio" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">UPI QR Studio</a>
+            <a href="https://tools.velqur.in/logo-maker" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Logo Maker</a>
+            <a href="https://tools.velqur.in/dev-utils" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Dev Workbench</a>
+            <a href="https://tools.velqur.in/ssh-tools" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">SSH Center</a>
+            <a href="https://tools.velqur.in/ai-prompts" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">AI Prompt Lab</a>
+            <a href="https://tools.velqur.in/crypto-calculator" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">Crypto &amp; SIP</a>
+            <a href="https://tools.velqur.in/rubikqube" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background: var(--glass-subtle); border-color: var(--glass-border); color: var(--text-primary);">3D Cube Solver</a>
           </div>
         </div>
 
-        <!-- AUTO-ADJUSTING 0PX SPONSOR SLOT (WCAG-Safe `inert`, Deferred AdSense) -->
+        <!-- AUTO-ADJUSTING 0PX SPONSOR SLOT (Zero HTTP 400 — Numeric Slot Guard + Auto Ads) -->
         <div
           id="hcSponsorSlot"
           data-sponsor-slot
@@ -2318,7 +2569,7 @@
             <span class="brand-img-fallback bg-gradient-to-br from-[#00E676] to-[#007A40] text-white font-black text-xs">HC</span>
           </span>
           <div>
-            <p class="font-display font-bold text-base" style="color: var(--text-primary);">Haal Chaal — Built with 💚 in India</p>
+            <p class="font-display font-bold text-base" style="color: var(--text-primary);">Haal Chaal — Built in India</p>
             <p class="text-xs mt-0.5" style="color: var(--text-secondary);">
               Flagship product of <a href="https://velqur.in/" class="font-bold text-hc-neon hover:underline">Velqur</a> · Founded by Ankit Shrivastav
             </p>
@@ -2328,6 +2579,7 @@
         <div class="flex flex-wrap justify-center gap-5 text-sm font-semibold" style="color: var(--text-secondary);">
           <a href="https://velqur.in/" class="hover:text-hc-neon transition-colors">Velqur HQ</a>
           <a href="https://tools.velqur.in/" class="hover:text-hc-neon transition-colors">Web Tools</a>
+          <a href="https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition-colors">PhonePe Appstore</a>
           <a href="https://haal-chaal.en.uptodown.com/android" target="_blank" rel="noopener noreferrer" class="hover:text-hc-neon transition-colors">Uptodown Store</a>
           <a href="https://velqur.in/about.html" class="hover:text-hc-neon transition-colors">About Us</a>
           <a href="https://velqur.in/privacy.html" class="hover:text-hc-neon transition-colors">Privacy Policy</a>
@@ -2342,6 +2594,20 @@
       </div>
     </div>
   </footer>
+
+  <!-- Sticky Mobile Bottom Quick-Download Dock (Hidden on Desktop) -->
+  <div class="hc-mobile-bar lg:hidden px-3 py-2.5 flex items-center justify-between gap-2">
+    <a id="stickyApkBtn" href="https://github.com/Velqur/haalchaal-apk/releases/latest" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl text-center text-xs font-extrabold text-white" style="background: linear-gradient(135deg, #00D671, #007A40);">
+      Download APK ↓
+    </a>
+    <a href="https://www.phonepeappstore.com/apps/social/haal-chaal/com.haal_chaal.haal_chaal/" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl border text-xs font-bold flex items-center gap-1.5 shrink-0" style="background: var(--glass-subtle); border-color: rgba(167, 139, 250, 0.48); color: var(--text-primary);">
+      <span class="w-4 h-4 rounded-full bg-purple-600 text-white text-[9px] font-extrabold inline-flex items-center justify-center" aria-hidden="true">पे</span>
+      <span>PhonePe</span>
+    </a>
+    <button type="button" data-share-wa class="w-10 h-10 rounded-xl border flex items-center justify-center shrink-0 cursor-pointer bg-[#25D366]/15 border-[#25D366]/45 text-[#4ADE80]" aria-label="Share Haal Chaal on WhatsApp">
+      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.02c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.14.11-1.84-.11-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.24-5.01-4.44-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.72.81 2.02.96.3.15.49.22.57.34.07.12.07.72-.17 1.4Z"/></svg>
+    </button>
+  </div>
 
   <script>
     (function () {
@@ -2405,7 +2671,7 @@
         startChatSimulation();
       }
 
-      /* 4. DUAL THEME ENGINE (Synced via `hc_theme`) */
+      /* 4. DUAL THEME ENGINE (Synced via `hc_theme`) + TOAST & SHARE HELPERS */
       const themeBtn = document.getElementById('themeToggleBtn');
       const themeIcon = document.getElementById('themeIcon');
       const metaThemeColor = document.querySelector('meta[name="theme-color"]');
@@ -2419,6 +2685,7 @@
         const isDark = theme !== 'light';
         const resolved = isDark ? 'dark' : 'light';
         htmlEl.setAttribute('data-theme', resolved);
+        htmlEl.classList.toggle('dark', isDark);
         if (themeIcon) themeIcon.innerHTML = isDark ? MOON_SVG : SUN_SVG;
         if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#050B09' : '#00A859');
         try { localStorage.setItem('hc_theme', resolved); } catch (_) {}
@@ -2427,6 +2694,40 @@
       applyTheme(htmlEl.getAttribute('data-theme') || 'dark');
       themeBtn?.addEventListener('click', () => {
         applyTheme(htmlEl.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+      });
+
+      const hcToastEl = document.getElementById('hcToast');
+      let hcToastTimer = null;
+      function showHcToast(msg) {
+        if (!hcToastEl) return;
+        hcToastEl.textContent = msg;
+        hcToastEl.classList.add('show');
+        window.clearTimeout(hcToastTimer);
+        hcToastTimer = window.setTimeout(() => hcToastEl.classList.remove('show'), 2400);
+      }
+
+      document.querySelectorAll('[data-copy-portal]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const ta = document.createElement('textarea');
+          ta.value = 'https://haalchaal.velqur.in/';
+          ta.style.cssText = 'position:fixed;opacity:0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showHcToast('Copied https://haalchaal.velqur.in/');
+          } catch (_) {
+            showHcToast('Link: https://haalchaal.velqur.in/');
+          }
+          document.body.removeChild(ta);
+        });
+      });
+
+      document.querySelectorAll('[data-share-wa]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const txt = "Try Haal Chaal by Velqur — India's fast, private Android messaging & HD WebRTC video calling app (Zero ad trackers, Studio Beauty & System PiP)! Download free: https://haalchaal.velqur.in/";
+          window.open(`https://wa.me/?text=${encodeURIComponent(txt)}`, '_blank', 'noopener,noreferrer');
+        });
       });
 
       /* 5. MOBILE DRAWER */
@@ -2486,9 +2787,10 @@
         revealEls.forEach((el) => el.classList.add('visible'));
       }
 
-      /* 8. DEFERRED ADSENSE + WCAG-SAFE 0PX-TO-AUTO SPONSOR ENGINE */
+      /* 8. DEFERRED ADSENSE (Zero HTTP 400 — Numeric Slot Guard + Auto Ads) */
       const sponsorSlots = Array.from(document.querySelectorAll('[data-sponsor-slot]'));
-      if (sponsorSlots.length && !isCrawler) {
+      const isVelqurHost = /(^|\.)velqur\.in$/i.test(window.location.hostname || '');
+      if (!isCrawler && isVelqurHost) {
         const inspectSlot = (slot) => {
           const adIns = slot.querySelector('ins.adsbygoogle');
           if (!adIns) return;
@@ -2500,7 +2802,12 @@
           slot.inert = !filled;
         };
 
-        sponsorSlots.forEach((slot) => {
+        const manualSlots = sponsorSlots.filter((slot) => {
+          const ins = slot.querySelector('ins.adsbygoogle');
+          return ins && /^\d+$/.test(ins.getAttribute('data-ad-slot') || '');
+        });
+
+        manualSlots.forEach((slot) => {
           const adIns = slot.querySelector('ins.adsbygoogle');
           if (adIns && 'MutationObserver' in window) {
             new MutationObserver(() => inspectSlot(slot)).observe(adIns, {
@@ -2525,7 +2832,7 @@
           s.crossOrigin = 'anonymous';
           s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6277909939753506';
           s.onload = () => {
-            sponsorSlots.forEach((slot) => {
+            manualSlots.forEach((slot) => {
               try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {}
               window.setTimeout(() => inspectSlot(slot), 1600);
               window.setTimeout(() => inspectSlot(slot), 4200);
@@ -2538,9 +2845,34 @@
         window.addEventListener('load', () => window.setTimeout(bootAdSense, 2800), { once: true });
       }
 
+      /* 8B. GOOGLEBOT-READY ZERO-TOUCH TOOLS REGISTRY SYNC (Updates Bridge Count & Links) */
+      (async function syncEcoTools() {
+        const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        try {
+          const url = isCrawler
+            ? 'https://tools.velqur.in/tools-registry.json'
+            : `https://tools.velqur.in/tools-registry.json?v=${Date.now()}`;
+          const res = await fetch(url, isCrawler ? {} : { cache: 'no-store' });
+          if (!res.ok) return;
+          const reg = await res.json();
+          if (!reg || !Array.isArray(reg.tools) || !reg.tools.length) return;
+          const tools = reg.tools.filter((t) => t && t.id && t.hidden !== true);
+          if (!tools.length) return;
+          document.querySelectorAll('.js-tool-count').forEach((n) => { n.textContent = String(tools.length); });
+          const grid = document.getElementById('hcEcoToolsGrid');
+          if (grid) {
+            grid.innerHTML = tools.map((t) => {
+              const slug = String(t.slug || t.id).replace(/^\/+/, '');
+              const href = esc(t.url || `https://tools.velqur.in/${slug}`);
+              return `<a href="${href}" class="px-3 py-2 rounded-xl border truncate hover:border-hc-neon transition-colors" style="background:var(--glass-subtle);border-color:var(--glass-border);color:var(--text-primary)">${esc(t.shortName || t.name)}</a>`;
+            }).join('');
+          }
+        } catch (_) {}
+      })();
+
       /* 9. LIVE GITHUB RELEASES AUTO-SYNC (`Velqur/haalchaal-apk`, Deferred Past Load) */
       const GITHUB_REPO = 'Velqur/haalchaal-apk';
-      const RELEASE_CACHE_KEY = 'hc_portal_release_v8';
+      const RELEASE_CACHE_KEY = 'hc_portal_release_v9';
       const RELEASE_CACHE_TTL_MS = 3 * 60 * 1000;
       let latestTag = '';
 
@@ -2642,6 +2974,7 @@
         });
 
         const dlBtn = document.getElementById('primaryDownloadBtn');
+        const stickyApkBtn = document.getElementById('stickyApkBtn');
         const dlSub = document.getElementById('downloadSubLabel');
         const fileEl = document.getElementById('releaseFileName');
         const dateEl = document.getElementById('releaseDateBadge');
@@ -2653,6 +2986,7 @@
           if (heroDlBtn) heroDlBtn.href = apk.browser_download_url;
           if (heroDlSub) heroDlSub.textContent = `Signed arm64 · ${mb} · Free ↓`;
           if (dlBtn) dlBtn.href = apk.browser_download_url;
+          if (stickyApkBtn) { stickyApkBtn.href = apk.browser_download_url; stickyApkBtn.textContent = `${tag || 'APK'} Download ↓`; }
           if (dlSub) dlSub.textContent = `${tag || 'Latest'} · ${mb} · Free`;
           if (fileEl) fileEl.textContent = apk.name;
           if (typeof apk.download_count === 'number' && apk.download_count > 0 && dlWrap && dlCount) {
@@ -2662,6 +2996,7 @@
         } else if (release.html_url) {
           if (heroDlBtn) heroDlBtn.href = release.html_url;
           if (dlBtn) dlBtn.href = release.html_url;
+          if (stickyApkBtn) stickyApkBtn.href = release.html_url;
           if (dlSub && tag) dlSub.textContent = `${tag} · Android arm64 · Free`;
         }
         if (dateEl && relDate) dateEl.textContent = `Updated ${relDate}`;
@@ -2724,7 +3059,7 @@
       }
       window.addEventListener('load', syncLatestRelease, { once: true });
 
-      /* 10. INTERACTIVE 3D PHONE PREVIEW */
+      /* 10. INTERACTIVE 3D PHONE PREVIEW (With Upload Ring, Live Timer & PiP) */
       const pTabs = document.querySelectorAll('.p-tab');
       const pViews = [
         document.getElementById('pView-0'),
@@ -2854,6 +3189,42 @@
 
       document.getElementById('pSendBtn')?.addEventListener('click', sendUserMsg);
       pChatInput?.addEventListener('keydown', (e) => { if (e.key === 'Enter') sendUserMsg(); });
+
+      /* Interactive In-Bubble Streaming Media Upload Ring Demo */
+      document.getElementById('pUploadDemoBtn')?.addEventListener('click', () => {
+        if (!pRoomBody || !pTyping) return;
+        const wrap = document.createElement('div');
+        wrap.className = 'p-bubble out flex items-center gap-2.5';
+        const svgId = 'upRing_' + Date.now();
+        wrap.innerHTML = `
+          <div class="relative w-9 h-9 rounded-full bg-black/35 flex items-center justify-center shrink-0">
+            <svg viewBox="0 0 36 36" class="w-9 h-9 -rotate-90">
+              <circle cx="18" cy="18" r="14" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+              <circle id="${svgId}" cx="18" cy="18" r="14" fill="none" stroke="#00E676" stroke-width="3" stroke-dasharray="88" stroke-dashoffset="88" stroke-linecap="round"/>
+            </svg>
+            <span class="up-pct absolute font-mono text-[8.5px] font-bold text-white">0%</span>
+          </div>
+          <div class="text-[11px] leading-tight">
+            <div class="font-bold">photo_hd.jpg</div>
+            <div class="up-sub text-[9.5px] text-white/75">Uploading inline...</div>
+          </div>`;
+        pRoomBody.insertBefore(wrap, pTyping);
+        pRoomBody.scrollTop = pRoomBody.scrollHeight;
+        let pct = 0;
+        const ring = wrap.querySelector(`#${svgId}`);
+        const pctEl = wrap.querySelector('.up-pct');
+        const subEl = wrap.querySelector('.up-sub');
+        const iv = window.setInterval(() => {
+          pct = Math.min(100, pct + 14);
+          if (ring) ring.style.strokeDashoffset = String((88 * (1 - pct / 100)).toFixed(1));
+          if (pctEl) pctEl.textContent = pct >= 100 ? '✓' : `${pct}%`;
+          if (pct >= 100) {
+            window.clearInterval(iv);
+            if (subEl) subEl.innerHTML = 'Sent · 1.2 MB <span class="text-[#53BDEB]">✓✓</span>';
+          }
+        }, 160);
+      });
+
       document.getElementById('pEmojiBtn')?.addEventListener('click', () => pEmojiTray?.classList.toggle('active'));
       document.querySelectorAll('.p-emoji').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -2899,9 +3270,11 @@
       document.getElementById('pQuickStatusBtn')?.addEventListener('click', () => openStatus('My Status', 'Capture photos or 60s trimmed videos with built-in crop & swipe-up gallery! ✨'));
       document.getElementById('svCloseBtn')?.addEventListener('click', () => pStatusOverlay?.classList.remove('active'));
 
-      /* Video Call, Studio Beauty & Virtual Ring Light Preview */
+      /* Video Call, Studio Beauty, Ring Light, Live Timer, Controls & Interactive PiP */
       const pCallOverlay = document.getElementById('pCallOverlay');
+      const pPipMini = document.getElementById('pPipMini');
       const vcRingBtn = document.getElementById('vcRingBtn');
+      const vcHintPill = document.getElementById('vcHintPill');
       const vcFilters = [
         { label: 'Natural', cls: 'vc-filter-natural' },
         { label: 'Studio', cls: 'vc-filter-studio' },
@@ -2909,15 +3282,67 @@
         { label: 'Off', cls: '' },
       ];
       let vcIdx = 0;
+      let vcSecs = 42;
+      let vcTimerIv = null;
+
+      function fmtCallSecs(s) {
+        return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+      }
+      function startVcClock() {
+        window.clearInterval(vcTimerIv);
+        vcTimerIv = window.setInterval(() => {
+          vcSecs++;
+          const str = fmtCallSecs(vcSecs);
+          const t1 = document.getElementById('vcCallTimer');
+          const t2 = document.getElementById('vcPipTimer');
+          if (t1) t1.textContent = str;
+          if (t2) t2.textContent = str;
+        }, 1000);
+      }
 
       function openCallDemo(name) {
         const nm = document.getElementById('vcCallerName');
         if (nm) nm.textContent = name;
+        pPipMini?.classList.remove('active');
         pCallOverlay?.classList.add('active');
+        startVcClock();
+      }
+      function closeCallDemo() {
+        window.clearInterval(vcTimerIv);
+        pCallOverlay?.classList.remove('active');
+        pPipMini?.classList.remove('active');
       }
       document.querySelectorAll('[data-open-call]').forEach((el) => el.addEventListener('click', () => openCallDemo(el.getAttribute('data-open-call') || 'Priya Sharma')));
       document.getElementById('pQuickCallBtn')?.addEventListener('click', () => openCallDemo('Priya Sharma'));
-      document.getElementById('vcEndBtn')?.addEventListener('click', () => pCallOverlay?.classList.remove('active'));
+      document.getElementById('vcEndBtn')?.addEventListener('click', closeCallDemo);
+      document.getElementById('vcPipBtn')?.addEventListener('click', () => {
+        pCallOverlay?.classList.remove('active');
+        pPipMini?.classList.add('active');
+        showHcToast('Minimized to floating PiP window!');
+      });
+      pPipMini?.addEventListener('click', () => {
+        pPipMini.classList.remove('active');
+        pCallOverlay?.classList.add('active');
+      });
+      pPipMini?.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          pPipMini.classList.remove('active');
+          pCallOverlay?.classList.add('active');
+        }
+      });
+      document.getElementById('vcSpeakerBtn')?.addEventListener('click', (e) => {
+        const on = e.currentTarget.classList.toggle('is-active');
+        if (vcHintPill) vcHintPill.textContent = on ? 'Speaker output ON' : 'Earpiece audio active';
+      });
+      document.getElementById('vcCamBtn')?.addEventListener('click', (e) => {
+        const muted = e.currentTarget.classList.toggle('is-muted');
+        if (vcHintPill) vcHintPill.textContent = muted ? 'Camera paused (audio continues)' : 'HD Camera active (24fps)';
+      });
+      document.getElementById('vcMicBtn')?.addEventListener('click', (e) => {
+        const muted = e.currentTarget.classList.toggle('is-muted');
+        if (vcHintPill) vcHintPill.textContent = muted ? 'Microphone muted' : 'Opus FEC mic active';
+      });
       document.getElementById('vcFilterBtn')?.addEventListener('click', () => {
         if (!pCallOverlay) return;
         vcFilters.forEach((f) => { if (f.cls) pCallOverlay.classList.remove(f.cls); });
